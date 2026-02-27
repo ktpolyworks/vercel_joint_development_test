@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  nextjs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nextjs-app
+    ports:
+      - "3010:3000"
+    environment:
+      - NODE_ENV=production
+    volumes: []
+    restart: unless-stopped
